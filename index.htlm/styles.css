@@ -1,0 +1,27 @@
+/* Estilos básicos para la flor */
+.flor-animada {
+    position: absolute;
+    width: 50px; /* Ajusta el tamaño de tu flor */
+    height: 50px;
+    pointer-events: none; /* Muy importante para que no bloquee otros clics */
+    transform: translate(-50%, -50%); /* Centra la flor exactamente en el clic */
+    background-color: blueviolet;
+    /* Aplica la animación */
+    animation: aparecer-y-desvanecer 1s forwards;
+}
+
+/* Definición de la animación */
+@keyframes aparecer-y-desvanecer {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5); /* Empieza pequeña y transparente */
+    }
+    20% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.1); /* Se agranda un poco */
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.8); /* Se desvanece y se encoge */
+    }
+}
